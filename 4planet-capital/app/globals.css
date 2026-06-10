@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+:root {
+  --navy: #0D0A1E;
+  --blue: #2E2EFF;
+  --lime: #C8FF6B;
+  --white: #FFFFFF;
+  --off-white: #F8F8F6;
+  --grey-100: #F2F2F0;
+  --grey-200: #E4E4E0;
+  --grey-300: #C8C8C4;
+  --grey-500: #8C8C88;
+  --grey-700: #4A4A46;
+  --black: #0A0A0A;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #FFFFFF;
+  color: #0A0A0A;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #C8C8C4; border-radius: 2px; }
